@@ -1,59 +1,44 @@
-# Style Guide
+# The Double Helix Dance
 
-## Overview
+A twisted ladder made of pairs,
+ATGC without many cares.
+The blueprint of life, so they say,
+Making proteins night and day.
 
-The Strands Agents style guide aims to establish consistent formatting, naming conventions, and structure across all code in the repository. We strive to make our code clean, readable, and maintainable.
+## Nucleotide Nonsense
 
-Where possible, we will codify these style guidelines into our linting rules and pre-commit hooks to automate enforcement and reduce the manual review burden.
+Adenine winks at Thymine true,
+"Let's pair up, just me and you!"
+Cytosine calls out to Guanine,
+"Our bond's stronger, if you know what I mean!"
 
-## Log Formatting
+## Replication Rhymes
 
-The format for Strands Agents logs is as follows:
+DNA unzips its coat,
+Like a molecular boat,
+Splitting down the middle seam,
+Creating life—how supreme!
 
-```python
-logger.debug("field1=<%s>, field2=<%s>, ... | human readable message", field1, field2, ...)
-```
+## Mutation Madness
 
-### Guidelines
+Sometimes a base will go astray,
+"I'm in the wrong spot!" it may say.
+A mutation here, a change right there,
+Giving evolution quite a scare!
 
-1. **Context**:
-   - Add context as `<FIELD>=<VALUE>` pairs at the beginning of the log
-     - Many log services (CloudWatch, Splunk, etc.) look for these patterns to extract fields for searching
-   - Use `,`'s to separate pairs
-   - Enclose values in `<>` for readability
-     - This is particularly helpful in displaying empty values (`field=` vs `field=<>`)
-   - Use `%s` for string interpolation as recommended by Python logging
-     - This is an optimization to skip string interpolation when the log level is not enabled
+## Transcription Tunes
 
-1. **Messages**:
-   - Add human-readable messages at the end of the log
-   - Use lowercase for consistency
-   - Avoid punctuation (periods, exclamation points, etc.) to reduce clutter
-   - Keep messages concise and focused on a single statement
-   - If multiple statements are needed, separate them with the pipe character (`|`)
-     - Example: `"processing request | starting validation"`
+RNA polymerase at the scene,
+Reading DNA like a machine.
+"I'll copy you," it says with glee,
+"And make some RNA for free!"
 
-### Examples
+## The Genomic Giggle
 
-#### Good
+Four billion bases in human code,
+That's quite a hefty genetic load!
+If stretched out end to end they say,
+Would reach the moon and halfway back our way!
 
-```python
-logger.debug("user_id=<%s>, action=<%s> | user performed action", user_id, action)
-logger.info("request_id=<%s>, duration_ms=<%d> | request completed", request_id, duration)
-logger.warning("attempt=<%d>, max_attempts=<%d> | retry limit approaching", attempt, max_attempts)
-```
-
-#### Poor
-
-```python
-# Avoid: No structured fields, direct variable interpolation in message
-logger.debug(f"User {user_id} performed action {action}")
-
-# Avoid: Inconsistent formatting, punctuation
-logger.info("Request completed in %d ms.", duration)
-
-# Avoid: No separation between fields and message
-logger.warning("Retry limit approaching! attempt=%d max_attempts=%d", attempt, max_attempts)
-```
-
-By following these log formatting guidelines, we ensure that logs are both human-readable and machine-parseable, making debugging and monitoring more efficient.
+*Remember friends, in your cell's nucleus tonight,
+Your DNA is dancing with all its might!*
